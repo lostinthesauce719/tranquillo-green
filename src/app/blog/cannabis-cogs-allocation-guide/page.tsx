@@ -38,7 +38,7 @@ export default function COGSGuidePage() {
           <div className="prose prose-invert max-w-none">
             <h2 className="text-2xl font-bold text-white mt-12 mb-4">What Is COGS Under 280E?</h2>
             <p className="text-text-muted mb-4">Under IRC 280E, cannabis businesses cannot deduct ordinary business expenses. The only deductions allowed are Cost of Goods Sold (COGS). This means every dollar you can legitimately classify as COGS directly reduces your federal tax bill.</p>
-            <p className="text-text-muted mb-4">The problem: most operators only claim product cost as COGS. They leave 30-60% of legitimate deductions on the table — facility rent, inventory labor, shipping, and more.</p>
+            <p className="text-text-muted mb-4">A common gap is claiming only product cost as COGS and leaving out inventoriable facility costs, inventory labor, and inbound shipping. Whether those amounts belong in COGS depends on the operation and has to be documented.</p>
 
             <h2 className="text-2xl font-bold text-white mt-12 mb-4">What's Deductible as COGS?</h2>
             <p className="text-text-muted mb-4">Under IRC 280E and related case law (Californians Helping to Alleviate Medical Problems v. Commissioner), the following are deductible as COGS:</p>
@@ -52,23 +52,8 @@ export default function COGSGuidePage() {
               <li><strong className="text-white">Insurance on inventory</strong> — Insurance for stored product</li>
             </ul>
 
-            <h2 className="text-2xl font-bold text-white mt-12 mb-4">How to Calculate COGS Allocation</h2>
-            <p className="text-text-muted mb-4">Here's the formula most operators get wrong:</p>
-            <div className="bg-surface-light rounded-lg border border-border p-6 my-6">
-              <p className="text-white font-mono text-sm mb-2">COGS = Direct Product Cost + (Facility Rent × 45%) + (Inventory Labor × 55%) + Inbound Shipping + Packaging + Testing</p>
-            </div>
-            <p className="text-text-muted mb-4">Example for a dispensary doing $5M/year:</p>
-            <div className="bg-surface-light rounded-lg border border-border p-6 my-6 space-y-2">
-              <p className="text-text-muted text-sm">Direct product cost: $1,750,000 (35%)</p>
-              <p className="text-text-muted text-sm">Facility rent allocation: $120,000 × 45% = $54,000</p>
-              <p className="text-text-muted text-sm">Inventory labor: $180,000 × 55% = $99,000</p>
-              <p className="text-text-muted text-sm">Inbound shipping: $28,000</p>
-              <p className="text-text-muted text-sm">Packaging: $42,000</p>
-              <p className="text-text-muted text-sm">Testing: $15,000</p>
-              <p className="text-white font-semibold border-t border-border pt-2 mt-2">Total COGS: $1,988,000 (39.8%)</p>
-              <p className="text-emerald-400 text-sm">vs. $1,750,000 without proper allocation = $238,000 additional deductions</p>
-              <p className="text-emerald-400 text-sm">Federal tax savings: $238,000 × 21% = $49,980/year</p>
-            </div>
+            <h2 className="text-2xl font-bold text-white mt-12 mb-4">What goes into a COGS allocation</h2>
+            <p className="text-text-muted mb-4">A documented allocation typically starts with direct product cost, then considers inventoriable facility costs, inventory labor, inbound shipping, packaging, and required testing. The share assigned to COGS depends on the operation and has to be supported.</p>
 
             <h2 className="text-2xl font-bold text-white mt-12 mb-4">The 471(c) Election</h2>
             <p className="text-text-muted mb-4">Section 471(c) allows certain cannabis operators to capitalize additional costs into inventory beyond what traditional COGS rules permit. This can significantly increase your deductible expenses.</p>
@@ -89,8 +74,8 @@ export default function COGSGuidePage() {
             <h2 className="text-2xl font-bold text-white mt-12 mb-4">Common COGS Mistakes</h2>
             <div className="space-y-4 mb-8">
               {[
-                { mistake: "Only claiming product cost", impact: "Leaving $100K-$500K in deductions on the table" },
-                { mistake: "Using the wrong rent percentage", impact: "IRS expects 45% for production facilities, not 100%" },
+                { mistake: "Only claiming product cost", impact: "Omitting inventoriable costs that may belong in COGS" },
+                { mistake: "Using an unsupported facility allocation", impact: "The share of facility cost in COGS has to match how the space is used, and it has to be documented" },
                 { mistake: "Including non-deductible labor", impact: "Only inventory-related labor qualifies — not admin or sales" },
                 { mistake: "No documentation", impact: "Without proper records, the IRS will disallow your COGS claims" },
                 { mistake: "Not filing 471(c) election", impact: "Missing out on additional capitalization opportunities" },
@@ -105,8 +90,8 @@ export default function COGSGuidePage() {
             <h2 className="text-2xl font-bold text-white mt-12 mb-4">How Tranquillo Green Automates COGS</h2>
             <p className="text-text-muted mb-4">Our allocation engine automatically:</p>
             <ul className="text-text-muted mb-4 list-disc pl-6 space-y-2">
-              <li>Calculates proper COGS allocation across all categories</li>
-              <li>Applies the correct percentages for your operator type</li>
+              <li>Records a COGS allocation across the categories you set</li>
+              <li>Keeps the basis used for facility and labor amounts</li>
               <li>Checks 471(c) eligibility and calculates the election impact</li>
               <li>Generates full audit trail documentation</li>
               <li>Produces CPA-ready workpapers in one click</li>
@@ -114,10 +99,10 @@ export default function COGSGuidePage() {
           </div>
 
           <div className="mt-12 bg-gradient-to-br from-emerald-500/10 to-emerald-500/5 rounded-2xl border border-emerald-500/20 p-8 text-center">
-            <h2 className="text-2xl font-bold text-white mb-4">Calculate Your COGS Savings</h2>
-            <p className="text-text-muted mb-6">See how much you could save with proper COGS allocation. Free 60-second calculator.</p>
-            <Link href="/tools/280e-calculator" className="inline-flex items-center gap-2 bg-emerald-500 hover:bg-emerald-600 text-white font-semibold px-8 py-4 rounded-lg transition-colors">
-              Try the Calculator <ArrowRight className="w-5 h-5" />
+            <h2 className="text-2xl font-bold text-white mb-4">Cost allocation and CPA-ready workpapers</h2>
+            <p className="text-text-muted mb-6">Tranquillo Green is self-serve 280E and 471(c) cost allocation and CPA-ready workpapers for Colorado operators.</p>
+            <Link href="/auth" className="inline-flex items-center gap-2 bg-emerald-500 hover:bg-emerald-600 text-white font-semibold px-8 py-4 rounded-lg transition-colors">
+              Get Started <ArrowRight className="w-5 h-5" />
             </Link>
           </div>
         </article>

@@ -185,17 +185,6 @@ export default function PricingPage() {
           })}
         </div>
 
-        <div className="mt-8 text-center">
-          <div className="inline-flex items-center gap-2 rounded-full border border-brand/20 bg-brand/5 px-4 py-2 text-sm text-brand">
-            <Check className="h-4 w-4" />
-            30-day money-back guarantee
-          </div>
-          <p className="mt-2 text-xs text-text-muted">
-            If Tranquillo Green doesn&apos;t identify meaningful tax savings or
-            operational value within 30 days, we&apos;ll refund you in full.
-          </p>
-        </div>
-
         <section className="mt-20">
           <h2 className="text-center text-2xl font-bold text-text-primary mb-8">
             Compare Plans
@@ -279,10 +268,10 @@ export default function PricingPage() {
             </div>
             <div>
               <h3 className="font-semibold text-text-primary">
-                What happens after 30 days if it is not a fit?
+                How do I get started?
               </h3>
               <p className="mt-2 text-text-muted">
-                If Tranquillo Green does not identify meaningful tax savings or operational value within 30 days of your paid subscription, we will refund you in full.
+                Create an account or contact us to talk through whether the product fits a Colorado operation. Tranquillo Green is self-serve 280E and 471(c) cost allocation and CPA-ready workpapers.
               </p>
             </div>
           </div>
@@ -290,10 +279,10 @@ export default function PricingPage() {
 
         <section className="mt-16 text-center rounded-2xl border border-brand/20 bg-gradient-to-br from-brand/5 to-surface p-8">
           <h2 className="text-2xl font-bold text-text-primary">
-            See your missed deductions before you pay
+            See how the workpapers are put together
           </h2>
           <p className="mx-auto mt-3 max-w-lg text-sm text-text-muted">
-            Use the calculator, then book a demo. If we do not find real savings or audit-ready output in the first 30 days, you do not pay.
+            Tranquillo Green is self-serve 280E and 471(c) cost allocation and CPA-ready workpapers for Colorado operators.
           </p>
           <div className="mt-6 flex flex-wrap justify-center gap-4">
             <a
@@ -304,10 +293,10 @@ export default function PricingPage() {
               <ArrowRight className="h-4 w-4" />
             </a>
             <a
-              href="/calculator"
+              href="/contact"
               className="inline-flex h-11 items-center gap-2 rounded-xl border border-border px-8 text-sm font-semibold text-text-secondary hover:border-brand/30 hover:text-brand transition-all"
             >
-              Calculate Savings First
+              Contact
             </a>
           </div>
         </section>

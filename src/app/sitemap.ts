@@ -1,16 +1,13 @@
 import { MetadataRoute } from "next";
 
-const BASE_URL = "https://tranquillo-green.vercel.app";
+const BASE_URL = "https://www.tranquillogreen.com";
 
 const staticPaths = [
   "",
   "/pricing",
   "/contact",
-  "/calculator",
   "/leads",
   "/ads/landing",
-  "/tools/280e-calculator",
-  "/tools/cogs-allocator",
   "/compare/quickbooks-vs-tranquillo-green",
   "/compare/cannabis-accounting-software",
   "/cannabis-accounting",

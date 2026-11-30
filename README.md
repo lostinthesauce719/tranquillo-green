@@ -17,8 +17,9 @@ Create `.env.local` in the project root:
 
 ```
 # Clerk — https://dashboard.clerk.com
-NEXT_PUBLIC_CLERK_PUBLISHABLE_KEY=pk_test_Z3JhbmQtd2FsbGFieS0yNy5jbGVyay5hY2NvdW50cy5kZXYk
-CLERK_SECRET_KEY=sk_test_vMgw5Ws4GTJn7UFUvxQxaPW5FyyRNQRmDTrQMfJi3Z
+# Read the real values from the Clerk dashboard. Do not commit them.
+NEXT_PUBLIC_CLERK_PUBLISHABLE_KEY=pk_test_your_key_here
+CLERK_SECRET_KEY=sk_test_your_key_here
 
 # Clerk routes
 NEXT_PUBLIC_CLERK_SIGN_IN_URL=/sign-in
@@ -26,12 +27,12 @@ NEXT_PUBLIC_CLERK_SIGN_UP_URL=/sign-up
 NEXT_PUBLIC_CLERK_AFTER_SIGN_IN_URL=/dashboard
 NEXT_PUBLIC_CLERK_AFTER_SIGN_UP_URL=/dashboard
 
-# Convex
-NEXT_PUBLIC_CONVEX_URL=https://wandering-seahorse-373.convex.cloud
+# Convex — from the Convex dashboard or `npx convex dev`
+NEXT_PUBLIC_CONVEX_URL=https://your-deployment.convex.cloud
 
 # Clerk -> Convex auth bridge
 CLERK_CONVEX_JWT_TEMPLATE=convex
-CLERK_JWT_ISSUER_DOMAIN=https://grand-wallaby-27.clerk.accounts.dev
+CLERK_JWT_ISSUER_DOMAIN=https://your-instance.clerk.accounts.dev
 ```
 
 ---
@@ -76,11 +77,11 @@ Clerk dashboard steps:
 1. Go to JWT Templates
 2. Create template named `convex`
 3. Audience / application ID: `convex`
-4. Use your Clerk issuer domain (for this project: `https://grand-wallaby-27.clerk.accounts.dev`)
+4. Copy the Issuer value from that template into the environment
 
 Then ensure `.env.local` includes:
 - `CLERK_CONVEX_JWT_TEMPLATE=convex`
-- `CLERK_JWT_ISSUER_DOMAIN=https://grand-wallaby-27.clerk.accounts.dev`
+- `CLERK_JWT_ISSUER_DOMAIN` set to that issuer (never commit the value)
 
 ## Seed Convex demo org (optional)
 If NEXT_PUBLIC_CONVEX_URL is set, you can seed the demo company used by the accounting workspace:

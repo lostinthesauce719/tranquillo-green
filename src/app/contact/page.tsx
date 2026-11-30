@@ -13,7 +13,6 @@ function ContactForm({ type }: { type: InquiryType }) {
     name: "",
     email: "",
     company: "",
-    phone: "",
     message: "",
     operatorType: "dispensary",
     clientCount: "",
@@ -29,7 +28,6 @@ function ContactForm({ type }: { type: InquiryType }) {
           name: formData.name,
           email: formData.email,
           company: formData.company || undefined,
-          phone: formData.phone || undefined,
           message: formData.message,
           inquiryType: type,
           operatorType: formData.operatorType !== "dispensary" ? formData.operatorType : undefined,
@@ -93,27 +91,15 @@ function ContactForm({ type }: { type: InquiryType }) {
         </div>
       </div>
 
-      <div className="grid gap-5 sm:grid-cols-2">
-        <div>
-          <label className="block text-sm font-medium text-text-primary mb-1.5">Company / Firm</label>
-          <input
-            type="text"
-            value={formData.company}
-            onChange={(e) => setFormData({ ...formData, company: e.target.value })}
-            className="w-full h-10 rounded-lg border border-border bg-surface px-3 text-sm text-text-primary placeholder:text-text-faint focus:border-brand focus:outline-none focus:ring-1 focus:ring-brand"
-            placeholder="Acme Dispensary"
-          />
-        </div>
-        <div>
-          <label className="block text-sm font-medium text-text-primary mb-1.5">Phone</label>
-          <input
-            type="tel"
-            value={formData.phone}
-            onChange={(e) => setFormData({ ...formData, phone: e.target.value })}
-            className="w-full h-10 rounded-lg border border-border bg-surface px-3 text-sm text-text-primary placeholder:text-text-faint focus:border-brand focus:outline-none focus:ring-1 focus:ring-brand"
-            placeholder="(555) 123-4567"
-          />
-        </div>
+      <div>
+        <label className="block text-sm font-medium text-text-primary mb-1.5">Company / Firm</label>
+        <input
+          type="text"
+          value={formData.company}
+          onChange={(e) => setFormData({ ...formData, company: e.target.value })}
+          className="w-full h-10 rounded-lg border border-border bg-surface px-3 text-sm text-text-primary placeholder:text-text-faint focus:border-brand focus:outline-none focus:ring-1 focus:ring-brand"
+          placeholder="Acme Dispensary"
+        />
       </div>
 
       {type === "demo" && (
@@ -305,7 +291,6 @@ export default function ContactPage() {
           <div className="mt-8 flex flex-wrap justify-center gap-8 text-xs text-text-faint">
             <Link href="/" className="hover:text-text-muted transition-colors">Home</Link>
             <Link href="/pricing" className="hover:text-text-muted transition-colors">Pricing</Link>
-            <Link href="/calculator" className="hover:text-text-muted transition-colors">280E Calculator</Link>
             <Link href="/partner" className="hover:text-text-muted transition-colors">CPA Partners</Link>
           </div>
           <p className="mt-6 text-center text-xs text-text-faint">

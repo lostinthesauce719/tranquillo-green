@@ -10,7 +10,6 @@ import {
   CreditCard,
   Calendar,
   Play,
-  BarChart3,
   FileText,
   AlertTriangle,
   DollarSign,
@@ -98,7 +97,7 @@ function CalendarPicker({ onSelect }: { onSelect: (date: string, time: string) =
 /* ─── Step: Company Info ──────────────────────────────────────────── */
 
 function StepInfo({ onNext }: { onNext: (data: Record<string, string>) => void }) {
-  const [form, setForm] = useState({ firstName: "", lastName: "", email: "", phone: "", company: "", licenseNumber: "", state: "", operatorType: "dispensary", revenueRange: "" });
+  const [form, setForm] = useState({ firstName: "", lastName: "", email: "", company: "", licenseNumber: "", state: "", operatorType: "dispensary", revenueRange: "" });
   const update = (key: string, value: string) => setForm((f) => ({ ...f, [key]: value }));
   const isValid = form.firstName && form.lastName && form.email && form.company && form.state && form.licenseNumber;
 
@@ -121,15 +120,9 @@ function StepInfo({ onNext }: { onNext: (data: Record<string, string>) => void }
           <label className="block text-sm font-medium text-text-primary mb-1.5">Work Email *</label>
           <input type="email" value={form.email} onChange={(e) => update("email", e.target.value)} className="w-full h-10 rounded-lg border border-border bg-surface px-3 text-sm text-text-primary placeholder:text-text-faint focus:border-brand focus:outline-none focus:ring-1 focus:ring-brand" placeholder="you@company.com" />
         </div>
-        <div className="grid gap-4 sm:grid-cols-2">
-          <div>
-            <label className="block text-sm font-medium text-text-primary mb-1.5">Phone</label>
-            <input type="tel" value={form.phone} onChange={(e) => update("phone", e.target.value)} className="w-full h-10 rounded-lg border border-border bg-surface px-3 text-sm text-text-primary placeholder:text-text-faint focus:border-brand focus:outline-none focus:ring-1 focus:ring-brand" />
-          </div>
-          <div>
-            <label className="block text-sm font-medium text-text-primary mb-1.5">Company Name *</label>
-            <input type="text" value={form.company} onChange={(e) => update("company", e.target.value)} className="w-full h-10 rounded-lg border border-border bg-surface px-3 text-sm text-text-primary placeholder:text-text-faint focus:border-brand focus:outline-none focus:ring-1 focus:ring-brand" />
-          </div>
+        <div>
+          <label className="block text-sm font-medium text-text-primary mb-1.5">Company Name *</label>
+          <input type="text" value={form.company} onChange={(e) => update("company", e.target.value)} className="w-full h-10 rounded-lg border border-border bg-surface px-3 text-sm text-text-primary placeholder:text-text-faint focus:border-brand focus:outline-none focus:ring-1 focus:ring-brand" />
         </div>
         <div className="grid gap-4 sm:grid-cols-2">
           <div>
@@ -321,8 +314,8 @@ function StepConfirmed({ date, time, companyName }: { date: string; time: string
         <a href="/pricing" className="flex items-center gap-2 rounded-lg border border-border bg-surface p-3 text-sm text-text-secondary hover:border-brand/30 hover:text-brand transition-all">
           <DollarSign className="h-4 w-4" /> View Pricing
         </a>
-        <a href="/calculator" className="flex items-center gap-2 rounded-lg border border-border bg-surface p-3 text-sm text-text-secondary hover:border-brand/30 hover:text-brand transition-all">
-          <BarChart3 className="h-4 w-4" /> 280E Calculator
+        <a href="/contact" className="flex items-center gap-2 rounded-lg border border-border bg-surface p-3 text-sm text-text-secondary hover:border-brand/30 hover:text-brand transition-all">
+          <FileText className="h-4 w-4" /> Contact
         </a>
         <a href="/" className="flex items-center gap-2 rounded-lg border border-border bg-surface p-3 text-sm text-text-secondary hover:border-brand/30 hover:text-brand transition-all">
           <FileText className="h-4 w-4" /> Back to Home
@@ -381,7 +374,6 @@ export default function DemoPage() {
         <div className="mt-8 flex flex-wrap justify-center gap-6 text-xs text-text-muted">
           <span className="flex items-center gap-1.5"><Shield className="h-3.5 w-3.5 text-brand" /> Encrypted & secure</span>
           <span className="flex items-center gap-1.5"><Check className="h-3.5 w-3.5 text-brand" /> No charge until demo</span>
-          <span className="flex items-center gap-1.5"><Check className="h-3.5 w-3.5 text-brand" /> 30-day money-back</span>
         </div>
       </div>
     </main>

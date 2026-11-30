@@ -1,6 +1,6 @@
 import { MetadataRoute } from "next";
 
-const BASE_URL = "https://tranquillo.green";
+const BASE_URL = "https://www.tranquillogreen.com";
 
 export default function robots(): MetadataRoute.Robots {
   return {

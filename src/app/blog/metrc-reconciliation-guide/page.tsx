@@ -88,8 +88,8 @@ export default function MetrcReconciliationPage() {
         </div>
 
         <div className="mt-12 bg-gradient-to-br from-emerald-500/10 to-emerald-500/5 rounded-2xl border border-emerald-500/20 p-8 text-center">
-          <h2 className="text-2xl font-bold text-white mb-4">Automate Your Metrc Reconciliation</h2>
-          <p className="text-text-muted mb-6">Stop spending hours on spreadsheets. Tranquillo Green reconciles Metrc to your books daily.</p>
+          <h2 className="text-2xl font-bold text-white mb-4">Metrc next to the books</h2>
+          <p className="text-text-muted mb-6">Tranquillo Green is self-serve 280E and 471(c) cost allocation and CPA-ready workpapers for Colorado operators.</p>
           <Link href="/sign-up" className="inline-flex items-center gap-2 bg-emerald-500 hover:bg-emerald-600 text-white font-semibold px-8 py-4 rounded-lg transition-colors">
             Start Free Trial <ArrowRight className="w-5 h-5" />
           </Link>

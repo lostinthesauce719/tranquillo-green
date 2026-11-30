@@ -46,8 +46,8 @@ const posts = [
   },
   {
     slug: "cannabis-audit-preparation-guide",
-    title: "Cannabis Audit Preparation: How to Be Ready in 48 Hours",
-    excerpt: "Most operators spend weeks preparing for an IRS audit. With the right systems, you can generate audit-ready workpapers in minutes.",
+    title: "Cannabis Audit Preparation",
+    excerpt: "A checklist for organizing books, COGS support, and inventory records before an IRS review.",
     date: "2026-05-08",
     readTime: "11 min",
     category: "Compliance",
@@ -55,7 +55,7 @@ const posts = [
   {
     slug: "cannabis-cpa-firm-growth",
     title: "How to Grow Your Cannabis CPA Practice Without Hiring",
-    excerpt: "The CPA partner program playbook: how top firms serve 3x more cannabis clients with the same headcount using automation.",
+    excerpt: "How a cannabis CPA practice can organize 280E workpapers, inventory reconciliation, and client reporting.",
     date: "2026-05-05",
     readTime: "9 min",
     category: "CPA Channel",

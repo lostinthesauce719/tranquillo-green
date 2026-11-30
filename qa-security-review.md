@@ -144,7 +144,7 @@ response.headers.set("Access-Control-Allow-Origin", origin ?? "*");
 
 ### L1: `auth.config.ts` has a hardcoded Clerk issuer domain as fallback
 **File:** `convex/auth.config.ts:1-12`
-**Impact:** The fallback `https://grand-wallaby-27.clerk.accounts.dev` is a specific Clerk instance. If `CLERK_JWT_ISSUER_DOMAIN` is not set in production, Convex will validate tokens against this potentially stale domain.
+**Impact:** A previous fallback pointed at a specific Clerk development instance. If `CLERK_JWT_ISSUER_DOMAIN` is not set, Convex auth must fail closed instead of trusting that instance.
 
 **Fix:** Make the env var required or use a clearly invalid placeholder that forces configuration.
 
@@ -170,7 +170,7 @@ response.headers.set("Access-Control-Allow-Origin", origin ?? "*");
 
 ### I2: `.env.local.example` shows safe placeholder values
 **File:** `.env.local.example`
-**Status:** Good — the example file uses placeholder values (`pk_test_your_publishable_key_here`, `***`) and `.gitignore` excludes `.env*` files.
+**Status:** Good — the example file uses placeholder values (`pk_test_your_key_here`, `sk_test_your_key_here`) and `.gitignore` excludes `.env*` files.
 
 ---
 

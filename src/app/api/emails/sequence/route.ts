@@ -12,9 +12,9 @@ const EMAIL_SEQUENCES = {
   "lead-nurture": {
     name: "Lead Nurture",
     emails: [
-      { day: 0, subject: "Your 280E savings estimate", template: "welcome" },
-      { day: 3, subject: "What if you could close books in 4 days?", template: "time-savings" },
-      { day: 6, subject: "\"We found $94K in missed deductions\"", template: "social-proof" },
+      { day: 0, subject: "How Tranquillo Green handles 280E allocations", template: "welcome" },
+      { day: 3, subject: "A look at the close workflow", template: "time-savings" },
+      { day: 6, subject: "CPA-ready workpapers for Colorado operators", template: "product-overview" },
       { day: 8, subject: "Serve more cannabis clients without hiring", template: "cpa-channel" },
       { day: 10, subject: "Tax season isn't waiting", template: "urgency" },
     ],

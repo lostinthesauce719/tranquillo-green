@@ -7,9 +7,9 @@ export const metadata: {
   description: string;
   openGraph: { title: string; description: string; type: string };
 } = {
-  title: "Cannabis Audit Preparation: Be Ready in 48 Hours | Tranquillo Green",
-  description: "Most operators spend weeks preparing for an IRS audit. With the right systems, you can generate audit-ready workpapers in minutes.",
-  openGraph: { title: "Cannabis Audit Prep Guide | Tranquillo Green", description: "How to be audit-ready in 48 hours. IRS audit preparation for cannabis operators.", type: "article" },
+  title: "Cannabis Audit Preparation Guide | Tranquillo Green",
+  description: "A checklist for organizing cannabis books, COGS support, and inventory records before an IRS review.",
+  openGraph: { title: "Cannabis Audit Prep Guide | Tranquillo Green", description: "A checklist for organizing cannabis books and COGS support.", type: "article" },
 };
 
 export default function Page() {
@@ -20,8 +20,8 @@ export default function Page() {
           <span className="text-xs font-medium text-emerald-400 bg-emerald-500/10 px-2 py-1 rounded">Compliance</span>
           <span className="text-text-muted text-xs ml-3">May 8, 2026 • 11 min read</span>
         </div>
-        <h1 className="text-3xl md:text-4xl font-bold text-white mb-6 leading-tight">Cannabis Audit Preparation: How to Be Ready in 48 Hours</h1>
-        <p className="text-text-muted text-lg mb-8">Most operators spend weeks preparing for an IRS audit. With the right systems, you can generate audit-ready workpapers in minutes.</p>
+        <h1 className="text-3xl md:text-4xl font-bold text-white mb-6 leading-tight">Cannabis Audit Preparation</h1>
+        <p className="text-text-muted text-lg mb-8">A checklist for organizing books, COGS support, and inventory records before an IRS review.</p>
         <div className="prose prose-invert max-w-none text-text-muted space-y-4">
           <h2 className="text-2xl font-bold text-white mt-12 mb-4">What Triggers a Cannabis Audit?</h2>
           <p>Cannabis operators face higher audit rates than most industries. Common triggers:</p>
@@ -40,7 +40,7 @@ export default function Page() {
             <li><strong className="text-white">Related-party transactions</strong> — Are intercompany transfers at fair market value?</li>
             <li><strong className="text-white">Cash handling</strong> — Are cash transactions properly recorded and reconciled?</li>
           </ul>
-          <h2 className="text-2xl font-bold text-white mt-12 mb-4">The 48-Hour Audit Prep Checklist</h2>
+          <h2 className="text-2xl font-bold text-white mt-12 mb-4">Audit prep checklist</h2>
           <div className="bg-surface-light rounded-lg border border-border p-6 my-6 space-y-3">
             {[
               "Trial balance with all accounts reconciled",
@@ -62,19 +62,19 @@ export default function Page() {
               </div>
             ))}
           </div>
-          <h2 className="text-2xl font-bold text-white mt-12 mb-4">How Tranquillo Green Makes You Audit-Ready</h2>
-          <p>Every transaction in Tranquillo Green is documented with:</p>
+          <h2 className="text-2xl font-bold text-white mt-12 mb-4">What the workpapers include</h2>
+          <p>A recorded transaction can carry:</p>
           <ul className="list-disc pl-6 space-y-2">
             <li>Source document reference</li>
             <li>280E allocation methodology</li>
             <li>Approval workflow history</li>
             <li>Audit trail (who changed what, when)</li>
           </ul>
-          <p className="mt-4">One click generates the complete audit package: workpapers, reconciliation reports, and supporting documentation.</p>
+          <p className="mt-4">Workpaper exports can include the allocation support, reconciliation reports, and the change history.</p>
         </div>
         <div className="mt-12 bg-gradient-to-br from-emerald-500/10 to-emerald-500/5 rounded-2xl border border-emerald-500/20 p-8 text-center">
-          <h2 className="text-2xl font-bold text-white mb-4">Be Audit-Ready, Always</h2>
-          <p className="text-text-muted mb-6">Stop scrambling when the IRS letter arrives. Tranquillo Green keeps you audit-ready year-round.</p>
+          <h2 className="text-2xl font-bold text-white mb-4">Cost allocation and CPA-ready workpapers</h2>
+          <p className="text-text-muted mb-6">Tranquillo Green is self-serve 280E and 471(c) cost allocation and CPA-ready workpapers for Colorado operators.</p>
           <Link href="/sign-up" className="inline-flex items-center gap-2 bg-emerald-500 hover:bg-emerald-600 text-white font-semibold px-8 py-4 rounded-lg transition-colors">
             Start Free Trial <ArrowRight className="w-5 h-5" />
           </Link>
