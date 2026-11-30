@@ -12,9 +12,9 @@ export default function CPAPartnersPage() {
             <Users className="w-4 h-4" />
             CPA Partner Program
           </div>
-          <h1 className="text-4xl md:text-5xl font-bold text-white mb-6">Serve More Cannabis Clients. Hire Zero.</h1>
+          <h1 className="text-4xl md:text-5xl font-bold text-white mb-6">CPA-ready workpapers for cannabis clients</h1>
           <p className="text-xl text-text-muted max-w-2xl mx-auto mb-8">
-            The only platform built for cannabis CPA firms. Multi-client portal, automated 280E + 471(c) allocations, white-label exports, and 20% revenue share.
+            A multi-client view of 280E and 471(c) cost allocation and workpaper exports for firms that serve Colorado operators.
           </p>
           <div className="flex flex-col sm:flex-row gap-4 justify-center">
             <Link href="#apply" className="inline-flex items-center justify-center gap-2 bg-emerald-500 hover:bg-emerald-600 text-white font-semibold px-8 py-4 rounded-lg transition-colors">
@@ -23,23 +23,6 @@ export default function CPAPartnersPage() {
             <Link href="/demo" className="inline-flex items-center justify-center gap-2 border border-border hover:border-emerald-500 text-white font-semibold px-8 py-4 rounded-lg transition-colors">
               Schedule a Demo
             </Link>
-          </div>
-        </section>
-
-        {/* Stats */}
-        <section className="max-w-4xl mx-auto px-6 pb-16">
-          <div className="grid grid-cols-2 md:grid-cols-4 gap-6">
-            {[
-              { value: "3-4x", label: "More Clients Per Head" },
-              { value: "16 hrs", label: "Saved Per Client/Month" },
-              { value: "20%", label: "Revenue Share" },
-              { value: "1-click", label: "CPA Workpapers" },
-            ].map((stat, i) => (
-              <div key={i} className="text-center">
-                <div className="text-2xl md:text-3xl font-bold text-emerald-400">{stat.value}</div>
-                <div className="text-text-muted text-sm mt-1">{stat.label}</div>
-              </div>
-            ))}
           </div>
         </section>
 
@@ -104,7 +87,7 @@ export default function CPAPartnersPage() {
         <section id="apply" className="max-w-2xl mx-auto px-6 pb-20">
           <div className="bg-surface-light rounded-2xl border border-border p-8">
             <h2 className="text-2xl font-bold text-white mb-2 text-center">Apply for Partnership</h2>
-            <p className="text-text-muted text-center mb-8">We accept 10 new partners per quarter. Apply now to secure your spot.</p>
+            <p className="text-text-muted text-center mb-8">Tell us about your firm. We will follow up by email.</p>
             <form className="space-y-4" onSubmit={(e) => e.preventDefault()}>
               <div className="grid grid-cols-2 gap-4">
                 <input className="bg-surface-mid border border-border rounded-lg px-4 py-3 text-white placeholder-text-muted focus:outline-none focus:ring-2 focus:ring-emerald-500" placeholder="First Name" />
@@ -112,7 +95,6 @@ export default function CPAPartnersPage() {
               </div>
               <input className="w-full bg-surface-mid border border-border rounded-lg px-4 py-3 text-white placeholder-text-muted focus:outline-none focus:ring-2 focus:ring-emerald-500" placeholder="Firm Name" />
               <input type="email" className="w-full bg-surface-mid border border-border rounded-lg px-4 py-3 text-white placeholder-text-muted focus:outline-none focus:ring-2 focus:ring-emerald-500" placeholder="Work Email" />
-              <input className="w-full bg-surface-mid border border-border rounded-lg px-4 py-3 text-white placeholder-text-muted focus:outline-none focus:ring-2 focus:ring-emerald-500" placeholder="Phone" />
               <select className="w-full bg-surface-mid border border-border rounded-lg px-4 py-3 text-white focus:outline-none focus:ring-2 focus:ring-emerald-500">
                 <option value="">Current cannabis clients</option>
                 <option value="0">None yet — starting practice</option>

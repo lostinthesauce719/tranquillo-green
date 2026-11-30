@@ -1,6 +1,6 @@
 import { Metadata } from "next";
 import Link from "next/link";
-import { ArrowRight, BookOpen, Calculator, FileCheck, Shield, AlertTriangle, CheckCircle2 } from "lucide-react";
+import { ArrowRight, BookOpen, FileCheck, Shield, AlertTriangle } from "lucide-react";
 
 export const metadata: Metadata = {
   title: "The Complete 280E Guide for Cannabis Operators | Tranquillo Green",
@@ -21,8 +21,8 @@ export default function Guide280EPage() {
           Everything you need to know about IRC 280E compliance — what's deductible, what's not, how to calculate COGS, the 471(c) election, and how to stay audit-ready.
         </p>
         <div className="flex flex-col sm:flex-row gap-4 justify-center">
-          <Link href="/tools/280e-calculator" className="inline-flex items-center justify-center gap-2 bg-emerald-500 hover:bg-emerald-600 text-white font-semibold px-8 py-4 rounded-lg transition-colors">
-            <Calculator className="w-5 h-5" /> Calculate Your Savings
+          <Link href="/auth" className="inline-flex items-center justify-center gap-2 bg-emerald-500 hover:bg-emerald-600 text-white font-semibold px-8 py-4 rounded-lg transition-colors">
+            Get Started
           </Link>
           <Link href="/sign-up" className="inline-flex items-center justify-center gap-2 border border-border hover:border-emerald-500 text-white font-semibold px-8 py-4 rounded-lg transition-colors">
             Start Free Trial
@@ -34,7 +34,7 @@ export default function Guide280EPage() {
         <div className="prose prose-invert max-w-none text-text-muted space-y-6">
           <h2 className="text-2xl font-bold text-white">What Is IRC 280E?</h2>
           <p>IRC Section 280E is a federal tax code provision that prohibits businesses trafficking in controlled substances (Schedule I or II) from deducting ordinary business expenses. Only Cost of Goods Sold (COGS) is deductible.</p>
-          <p>This means cannabis businesses — even in legal states — cannot deduct rent, marketing, payroll (non-inventory), insurance, or most operating expenses on their federal tax returns. The result: effective federal tax rates of 40-70%.</p>
+          <p>This means cannabis businesses — even in legal states — cannot deduct rent, marketing, payroll (non-inventory), insurance, or most operating expenses on their federal tax returns. The result is a higher effective federal tax rate than a typical business.</p>
 
           <h2 className="text-2xl font-bold text-white mt-12">What IS Deductible Under 280E</h2>
           <div className="bg-surface-light rounded-xl border border-border p-6 space-y-3">
@@ -45,19 +45,19 @@ export default function Guide280EPage() {
               <li>Product packaging materials</li>
               <li>Mandatory state testing</li>
             </ul>
-            <h3 className="text-white font-semibold mt-4">Allocated COGS (partially deductible)</h3>
+            <h3 className="text-white font-semibold mt-4">Costs that may be allocable to COGS</h3>
             <ul className="list-disc pl-6 space-y-1 text-sm">
-              <li>Facility rent: 45% deductible (production/storage portion)</li>
-              <li>Inventory labor: 55% deductible (direct inventory handling)</li>
-              <li>Utilities for production: allocated by square footage</li>
-              <li>Insurance on inventory: 100% deductible</li>
+              <li>Facility costs tied to production or storage, when documented</li>
+              <li>Labor that handles inventory</li>
+              <li>Utilities for production space</li>
+              <li>Insurance on inventory</li>
             </ul>
           </div>
 
           <h2 className="text-2xl font-bold text-white mt-12">What Is NOT Deductible</h2>
           <div className="bg-red-500/5 rounded-xl border border-red-500/20 p-6 space-y-2">
             <ul className="list-disc pl-6 space-y-1 text-sm">
-              <li>Facility rent for retail/admin space (55% of total rent)</li>
+              <li>Facility rent for retail or admin space that is not inventoriable</li>
               <li>Marketing and advertising</li>
               <li>Sales team payroll</li>
               <li>Administrative staff payroll</li>
@@ -78,7 +78,7 @@ export default function Guide280EPage() {
           <div className="space-y-3">
             {[
               { mistake: "Deducting all expenses like a normal business", risk: "IRS audit, penalties, back taxes" },
-              { mistake: "Only claiming product cost as COGS", risk: "Leaving $100K-$500K in deductions on the table" },
+              { mistake: "Only claiming product cost as COGS", risk: "Omitting inventoriable costs that may belong in COGS" },
               { mistake: "Using the wrong rent allocation percentage", risk: "IRS disallowance of COGS claims" },
               { mistake: "No documentation for allocations", risk: "Burden of proof shifts to you in an audit" },
               { mistake: "Not filing 471(c) election when eligible", risk: "Missing additional capitalization benefits" },
@@ -99,11 +99,6 @@ export default function Guide280EPage() {
 
           <h2 className="text-2xl font-bold text-white mt-12">Related Resources</h2>
           <div className="grid md:grid-cols-2 gap-4 not-prose">
-            <Link href="/tools/280e-calculator" className="bg-surface-light rounded-xl border border-border p-4 hover:border-emerald-500/50 transition-colors">
-              <Calculator className="w-5 h-5 text-emerald-400 mb-2" />
-              <h3 className="text-white font-medium text-sm">280E Savings Calculator</h3>
-              <p className="text-text-muted text-xs mt-1">Calculate your potential savings in 60 seconds</p>
-            </Link>
             <Link href="/blog/cannabis-cogs-allocation-guide" className="bg-surface-light rounded-xl border border-border p-4 hover:border-emerald-500/50 transition-colors">
               <FileCheck className="w-5 h-5 text-emerald-400 mb-2" />
               <h3 className="text-white font-medium text-sm">COGS Allocation Guide</h3>
@@ -125,12 +120,11 @@ export default function Guide280EPage() {
 
       <section className="max-w-4xl mx-auto px-6 pb-20">
         <div className="bg-gradient-to-br from-emerald-500/10 to-emerald-500/5 rounded-2xl border border-emerald-500/20 p-8 text-center">
-          <h2 className="text-2xl font-bold text-white mb-4">Stop Overpaying on 280E</h2>
-          <p className="text-text-muted mb-6 max-w-xl mx-auto">Automate your 280E compliance with Tranquillo Green. Most operators find $75K-$200K in annual savings.</p>
-          <Link href="/sign-up" className="inline-flex items-center gap-2 bg-emerald-500 hover:bg-emerald-600 text-white font-semibold px-8 py-4 rounded-lg transition-colors">
-            Start Your Free Trial <ArrowRight className="w-5 h-5" />
+          <h2 className="text-2xl font-bold text-white mb-4">Cost allocation and CPA-ready workpapers</h2>
+          <p className="text-text-muted mb-6 max-w-xl mx-auto">Tranquillo Green is self-serve 280E and 471(c) cost allocation and CPA-ready workpapers for Colorado operators.</p>
+          <Link href="/auth" className="inline-flex items-center gap-2 bg-emerald-500 hover:bg-emerald-600 text-white font-semibold px-8 py-4 rounded-lg transition-colors">
+            Get Started <ArrowRight className="w-5 h-5" />
           </Link>
-          <p className="text-text-muted text-xs mt-4">14-day free trial • No credit card • 30-day money-back guarantee</p>
         </div>
       </section>
     </main>

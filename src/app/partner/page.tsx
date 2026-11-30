@@ -13,9 +13,7 @@ import {
   Zap,
   ChevronRight,
   Star,
-  Quote,
   Mail,
-  Phone,
   Globe,
 } from "lucide-react";
 
@@ -57,7 +55,7 @@ const features = [
     icon: Users,
     title: "Multi-Client Portal",
     description:
-      "Manage 20+ cannabis operators from a single dashboard. Monitor allocation status, period close, and exports across your entire portfolio.",
+      "Manage cannabis operator clients from a single dashboard. Monitor allocation status, period close, and exports across the portfolio.",
   },
   {
     icon: Palette,
@@ -69,7 +67,7 @@ const features = [
     icon: Shield,
     title: "Complete Audit Trail",
     description:
-      "Every allocation decision, override, and approval is logged with timestamps. Defend your methodology in any IRS examination.",
+      "Every allocation decision, override, and approval is logged with timestamps.",
   },
   {
     icon: FileText,
@@ -87,7 +85,7 @@ const features = [
     icon: Zap,
     title: "Automated Allocations",
     description:
-      "Replace 40+ hours of manual cost study work per client. The engine handles routine allocations; you focus on exceptions.",
+      "The engine handles routine allocations so review time can stay on exceptions.",
   },
 ];
 
@@ -142,30 +140,6 @@ const pricingTiers = [
     ],
     cta: "Apply for Partnership",
     highlighted: false,
-  },
-];
-
-const testimonials = [
-  {
-    quote:
-      "We used to spend 40+ hours building 280E cost studies by hand. Now we do it in under 4 hours with TG. Our clients get better results and we can take on 3x more accounts.",
-    author: "Sarah Chen",
-    title: "Partner, Greenfield CPA Group",
-    rating: 5,
-  },
-  {
-    quote:
-      "The audit trail alone is worth the subscription. When the IRS asks questions, we have every allocation decision documented with full rationale.",
-    author: "Michael Rodriguez",
-    title: "Founder, Cannabis Compliance Partners",
-    rating: 5,
-  },
-  {
-    quote:
-      "White-label exports let us deliver professional packages under our brand. Our clients think we built this technology in-house.",
-    author: "Jessica Park",
-    title: "Senior Manager, Pacific Cannabis Advisory",
-    rating: 5,
   },
 ];
 
@@ -288,35 +262,6 @@ function PricingCard({
       >
         {cta}
       </Link>
-    </div>
-  );
-}
-
-function TestimonialCard({
-  quote,
-  author,
-  title,
-  rating,
-}: (typeof testimonials)[0]) {
-  return (
-    <div className="rounded-2xl border border-border bg-surface-mid p-6">
-      <div className="flex gap-1 mb-3">
-        {Array.from({ length: rating }).map((_, i) => (
-          <Star
-            key={i}
-            className="h-4 w-4 fill-current"
-            style={{ color: "#d4922a" }}
-          />
-        ))}
-      </div>
-      <Quote className="h-5 w-5 text-text-faint mb-2" />
-      <p className="text-sm text-text-secondary leading-relaxed mb-4">
-        &ldquo;{quote}&rdquo;
-      </p>
-      <div className="border-t border-border pt-3">
-        <div className="font-medium text-sm">{author}</div>
-        <div className="text-xs text-text-muted">{title}</div>
-      </div>
     </div>
   );
 }
@@ -467,48 +412,6 @@ export default function PartnerPage() {
         </div>
       </section>
 
-      {/* ─── SOCIAL PROOF ──────────────────────────────────────── */}
-      <section className="py-20 sm:py-28">
-        <div className="mx-auto max-w-6xl px-6">
-          <SectionHeader
-            eyebrow="Trusted by Cannabis CPAs"
-            title="Firms already scaling with Tranquillo Green"
-            description="Join the firms automating their 280E workflows and growing their cannabis practices."
-          />
-
-          {/* Firm logos placeholder */}
-          <div className="mt-12 rounded-2xl border border-border bg-surface-mid p-8">
-            <div className="text-center text-sm text-text-muted mb-6">
-              Trusted by firms including
-            </div>
-            <div className="flex flex-wrap items-center justify-center gap-8 md:gap-12">
-              {[
-                "Greenfield CPA Group",
-                "Cannabis Compliance Partners",
-                "Pacific Cannabis Advisory",
-                "Verdant Tax Solutions",
-                "Emerald Accounting Co.",
-              ].map((firm) => (
-                <div
-                  key={firm}
-                  className="flex items-center gap-2 text-text-faint"
-                >
-                  <Building2 className="h-5 w-5" />
-                  <span className="text-sm font-medium">{firm}</span>
-                </div>
-              ))}
-            </div>
-          </div>
-
-          {/* Testimonials */}
-          <div className="mt-12 grid gap-6 md:grid-cols-3">
-            {testimonials.map((testimonial) => (
-              <TestimonialCard key={testimonial.author} {...testimonial} />
-            ))}
-          </div>
-        </div>
-      </section>
-
       {/* ─── CTA / APPLICATION FORM ──────────────────────────────── */}
       <section className="py-20 sm:py-28">
         <div className="mx-auto max-w-6xl px-6">
@@ -526,9 +429,9 @@ export default function PartnerPage() {
                   Apply for Partner Access
                 </h2>
                 <p className="mt-4 text-lg text-text-muted leading-relaxed">
-                  Join the growing network of cannabis CPAs using Tranquillo Green to
-                  automate 280E compliance. Fill out the form and our partnerships team
-                  will reach out within 24 hours.
+                  Tranquillo Green is self-serve 280E and 471(c) cost allocation and
+                  CPA-ready workpapers for Colorado operators. Fill out the form and
+                  we will follow up by email.
                 </p>
                 <div className="mt-8 space-y-4">
                   <div className="flex items-center gap-3 text-sm text-text-secondary">
@@ -548,10 +451,6 @@ export default function PartnerPage() {
                   <div className="flex items-center gap-3 text-sm text-text-muted">
                     <Mail className="h-4 w-4 text-text-faint" />
                     partners@tranquillogreen.com
-                  </div>
-                  <div className="flex items-center gap-3 text-sm text-text-muted">
-                    <Phone className="h-4 w-4 text-text-faint" />
-                    (415) 555-0142
                   </div>
                   <div className="flex items-center gap-3 text-sm text-text-muted">
                     <Globe className="h-4 w-4 text-text-faint" />

@@ -39,14 +39,6 @@ export default function Page() {
             <li>Security for production areas</li>
             <li>Packaging and labeling</li>
           </ul>
-          <h2 className="text-2xl font-bold text-white mt-12 mb-4">Real-World Impact</h2>
-          <div className="bg-surface-light rounded-lg border border-border p-6 my-6 space-y-2">
-            <p className="text-text-muted text-sm">Cultivator doing $3M/year:</p>
-            <p className="text-text-muted text-sm">Standard COGS: $1,050,000 (35%)</p>
-            <p className="text-text-muted text-sm">With 471(c): $1,320,000 (44%)</p>
-            <p className="text-text-muted text-sm">Additional deductions: $270,000</p>
-            <p className="text-emerald-400 text-sm">Federal tax savings: $270,000 × 21% = $56,700/year</p>
-          </div>
           <h2 className="text-2xl font-bold text-white mt-12 mb-4">How to Make the Election</h2>
           <p>The 471(c) election is made by attaching a statement to your timely-filed tax return (including extensions). The statement must include:</p>
           <ul className="list-disc pl-6 space-y-2">
@@ -57,10 +49,10 @@ export default function Page() {
           <p className="mt-4"><strong className="text-white">Important:</strong> Once made, the election is binding for all future years unless you get IRS consent to change.</p>
         </div>
         <div className="mt-12 bg-gradient-to-br from-emerald-500/10 to-emerald-500/5 rounded-2xl border border-emerald-500/20 p-8 text-center">
-          <h2 className="text-2xl font-bold text-white mb-4">Check Your 471(c) Eligibility</h2>
-          <p className="text-text-muted mb-6">Our calculator checks if you qualify and estimates your potential savings.</p>
-          <Link href="/tools/280e-calculator" className="inline-flex items-center gap-2 bg-emerald-500 hover:bg-emerald-600 text-white font-semibold px-8 py-4 rounded-lg transition-colors">
-            Try the Calculator <ArrowRight className="w-5 h-5" />
+          <h2 className="text-2xl font-bold text-white mb-4">Cost allocation and CPA-ready workpapers</h2>
+          <p className="text-text-muted mb-6">Tranquillo Green is self-serve 280E and 471(c) cost allocation and CPA-ready workpapers for Colorado operators.</p>
+          <Link href="/auth" className="inline-flex items-center gap-2 bg-emerald-500 hover:bg-emerald-600 text-white font-semibold px-8 py-4 rounded-lg transition-colors">
+            Get Started <ArrowRight className="w-5 h-5" />
           </Link>
         </div>
       </article>

@@ -9,14 +9,14 @@ const leadMagnets = [
   {
     id: "280e-guide",
     title: "280E Deduction Checklist",
-    description: "The complete list of deductible COGS categories most operators miss. Includes facility rent allocation, labor classification, and 471(c) election criteria.",
+    description: "A checklist of COGS categories to review with a CPA, including facility costs, labor classification, and 471(c) election criteria.",
     icon: "📋",
     pages: "12 pages",
   },
   {
-    id: "cogs-calculator",
-    title: "COGS Optimization Spreadsheet",
-    description: "Pre-built Excel template with formulas for calculating optimal COGS allocation across multiple entities and license types.",
+    id: "cogs-template",
+    title: "COGS Category Spreadsheet",
+    description: "A spreadsheet for organizing COGS categories across entities and license types.",
     icon: "📊",
     pages: "Excel template",
   },
@@ -70,7 +70,7 @@ export default function LeadsPage() {
             Cannabis Accounting Resources
           </h1>
           <p className="mx-auto mt-3 max-w-xl text-base text-text-secondary">
-            Free guides, templates, and calculators for cannabis operators and CPAs. No spam. Unsubscribe anytime.
+            Guides and templates for cannabis operators and CPAs. No spam. Unsubscribe anytime.
           </p>
         </section>
 
@@ -120,11 +120,6 @@ export default function LeadsPage() {
           ))}
         </div>
 
-        {/* Trust */}
-        <div className="mt-8 text-center text-xs text-text-muted">
-          Join 500+ cannabis operators and CPAs who get our weekly insights. No spam. Unsubscribe anytime.
-        </div>
-
         {/* CTA */}
         <div className="mt-12 text-center rounded-2xl border border-brand/20 bg-gradient-to-br from-brand/5 to-surface p-8">
           <h2 className="text-xl font-bold text-text-primary">Ready to automate your 280E allocations?</h2>
@@ -135,8 +130,8 @@ export default function LeadsPage() {
             <Link href="/demo" className="inline-flex h-11 items-center gap-2 rounded-xl bg-brand px-6 text-sm font-semibold text-white shadow-sm hover:bg-brand/90 transition-all">
               Schedule a Demo <ArrowRight className="h-4 w-4" />
             </Link>
-            <Link href="/calculator" className="inline-flex h-11 items-center rounded-xl border border-border px-6 text-sm font-semibold text-text-secondary hover:border-brand/30 hover:text-brand transition-all">
-              Try the Calculator
+            <Link href="/contact" className="inline-flex h-11 items-center rounded-xl border border-border px-6 text-sm font-semibold text-text-secondary hover:border-brand/30 hover:text-brand transition-all">
+              Contact
             </Link>
           </div>
         </div>

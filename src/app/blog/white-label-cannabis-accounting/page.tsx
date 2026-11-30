@@ -32,7 +32,7 @@ export default function Page() {
             <li><strong className="text-white">Monthly reports</strong> — Automated delivery with your commentary</li>
           </ul>
           <h2 className="text-2xl font-bold text-white mt-12 mb-4">Why This Matters for Growth</h2>
-          <p>Firms that offer white-label reporting win bigger clients, retain them longer, and command higher fees. It's the difference between a $500/mo bookkeeping engagement and a $3,000/mo CFO advisory relationship.</p>
+          <p>White-label reporting lets a firm send financial statements and 280E workpapers under its own name.</p>
           <h2 className="text-2xl font-bold text-white mt-12 mb-4">How Tranquillo Green Does It</h2>
           <p>Our white-label system lets you:</p>
           <ul className="list-disc pl-6 space-y-2">

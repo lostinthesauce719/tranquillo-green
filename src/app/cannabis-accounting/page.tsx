@@ -1,6 +1,6 @@
 import { Metadata } from "next";
 import Link from "next/link";
-import { ArrowRight, BookOpen, Calculator, FileCheck, Shield, Zap } from "lucide-react";
+import { ArrowRight, BookOpen, FileCheck, Shield, Zap } from "lucide-react";
 
 export const metadata: Metadata = {
   title: "Cannabis Accounting Software | Tranquillo Green",
@@ -47,14 +47,14 @@ export default function CannabisAccountingPage() {
         <section className="max-w-4xl mx-auto px-6 pt-20 pb-16 text-center">
           <h1 className="text-4xl md:text-5xl font-bold text-white mb-6">Cannabis Accounting Software</h1>
           <p className="text-xl text-text-muted max-w-2xl mx-auto mb-8">
-            The only platform that understands IRC 280E natively. Automated COGS allocation, Metrc reconciliation, multi-entity consolidation, and CPA-ready exports.
+            Self-serve 280E and 471(c) cost allocation, inventory reconciliation, and CPA-ready workpapers for Colorado operators.
           </p>
           <div className="flex flex-col sm:flex-row gap-4 justify-center">
-            <Link href="/sign-up" className="inline-flex items-center justify-center gap-2 bg-emerald-500 hover:bg-emerald-600 text-white font-semibold px-8 py-4 rounded-lg transition-colors">
-              Start Free Trial <ArrowRight className="w-5 h-5" />
+            <Link href="/auth" className="inline-flex items-center justify-center gap-2 bg-emerald-500 hover:bg-emerald-600 text-white font-semibold px-8 py-4 rounded-lg transition-colors">
+              Get Started <ArrowRight className="w-5 h-5" />
             </Link>
-            <Link href="/tools/280e-calculator" className="inline-flex items-center justify-center gap-2 border border-border hover:border-emerald-500 text-white font-semibold px-8 py-4 rounded-lg transition-colors">
-              <Calculator className="w-5 h-5" /> Try the Calculator
+            <Link href="/contact" className="inline-flex items-center justify-center gap-2 border border-border hover:border-emerald-500 text-white font-semibold px-8 py-4 rounded-lg transition-colors">
+              Contact
             </Link>
           </div>
         </section>
@@ -82,12 +82,12 @@ export default function CannabisAccountingPage() {
           <h2 className="text-2xl font-bold text-white mb-8">Everything You Need</h2>
           <div className="space-y-4">
             {[
-              { title: "Automated 280E COGS Allocation", desc: "Facility rent (45%), inventory labor (55%), shipping, packaging — calculated automatically with full audit trail." },
+              { title: "Automated 280E COGS Allocation", desc: "Facility costs, inventory labor, shipping, and packaging, with a record of how each amount was assigned." },
               { title: "471(c) Election Support", desc: "Check eligibility and calculate the impact of capitalizing additional costs into inventory." },
               { title: "Metrc Reconciliation", desc: "Daily sync with Metrc packages. Catch inventory variances before they become audit findings." },
               { title: "Multi-Entity Consolidation", desc: "Manage cultivation, manufacturing, and retail entities in one platform. Intercompany eliminations automated." },
               { title: "CPA-Ready Workpapers", desc: "One-click export of 280E workpapers, financial statements, and audit packages. Your CPA will love you." },
-              { title: "Month-End Close Automation", desc: "Bank rec, inventory adjustment, 280E allocation — all automated. Close in days, not weeks." },
+              { title: "Month-End Close", desc: "Bank reconciliation, inventory adjustment, and 280E allocation in one close workflow." },
               { title: "Cash Reconciliation", desc: "Built for cash-heavy operations. Daily cash counts, variance tracking, and deposit matching." },
               { title: "White-Label CPA Exports", desc: "CPA partners can export reports under their own brand. Perfect for firms serving multiple clients." },
             ].map((feature, i) => (
@@ -137,11 +137,6 @@ export default function CannabisAccountingPage() {
               <h3 className="text-white font-semibold mb-2 group-hover:text-emerald-400">280E Complete Guide</h3>
               <p className="text-text-muted text-sm">Everything you need to know about IRC 280E compliance, COGS deductions, and the 471(c) election.</p>
             </Link>
-            <Link href="/tools/280e-calculator" className="bg-surface-light rounded-xl border border-border p-6 hover:border-emerald-500/50 transition-colors group">
-              <Calculator className="w-6 h-6 text-emerald-400 mb-4" />
-              <h3 className="text-white font-semibold mb-2 group-hover:text-emerald-400">280E Savings Calculator</h3>
-              <p className="text-text-muted text-sm">Calculate your potential tax savings in 60 seconds. Free, no signup required.</p>
-            </Link>
             <Link href="/compare/quickbooks-vs-tranquillo-green" className="bg-surface-light rounded-xl border border-border p-6 hover:border-emerald-500/50 transition-colors group">
               <Shield className="w-6 h-6 text-emerald-400 mb-4" />
               <h3 className="text-white font-semibold mb-2 group-hover:text-emerald-400">vs QuickBooks</h3>
@@ -150,7 +145,7 @@ export default function CannabisAccountingPage() {
             <Link href="/cpa-partners" className="bg-surface-light rounded-xl border border-border p-6 hover:border-emerald-500/50 transition-colors group">
               <FileCheck className="w-6 h-6 text-emerald-400 mb-4" />
               <h3 className="text-white font-semibold mb-2 group-hover:text-emerald-400">CPA Partner Program</h3>
-              <p className="text-text-muted text-sm">Serve more cannabis clients without hiring. White-label exports, 20% revenue share.</p>
+              <p className="text-text-muted text-sm">Firm access, white-label exports, and workpapers a CPA can review.</p>
             </Link>
           </div>
         </section>
@@ -158,12 +153,11 @@ export default function CannabisAccountingPage() {
         {/* CTA */}
         <section className="max-w-4xl mx-auto px-6 pb-20">
           <div className="bg-gradient-to-br from-emerald-500/10 to-emerald-500/5 rounded-2xl border border-emerald-500/20 p-8 text-center">
-            <h2 className="text-2xl font-bold text-white mb-4">Ready to Switch?</h2>
-            <p className="text-text-muted mb-6 max-w-xl mx-auto">Import your data from QuickBooks in 24 hours. Most operators see ROI in the first month.</p>
-            <Link href="/sign-up" className="inline-flex items-center gap-2 bg-emerald-500 hover:bg-emerald-600 text-white font-semibold px-8 py-4 rounded-lg transition-colors">
-              Start Your Free Trial <ArrowRight className="w-5 h-5" />
+            <h2 className="text-2xl font-bold text-white mb-4">Cost allocation and CPA-ready workpapers</h2>
+            <p className="text-text-muted mb-6 max-w-xl mx-auto">Tranquillo Green is self-serve 280E and 471(c) cost allocation and CPA-ready workpapers for Colorado operators.</p>
+            <Link href="/auth" className="inline-flex items-center gap-2 bg-emerald-500 hover:bg-emerald-600 text-white font-semibold px-8 py-4 rounded-lg transition-colors">
+              Get Started <ArrowRight className="w-5 h-5" />
             </Link>
-            <p className="text-text-muted text-xs mt-4">14-day free trial • No credit card • 30-day money-back guarantee</p>
           </div>
         </section>
       </main>

@@ -54,8 +54,8 @@ export default function Page() {
             <li>Lock the period</li>
             <li>Distribute reports to stakeholders</li>
           </ul>
-          <h2 className="text-2xl font-bold text-white mt-12 mb-4">How Tranquillo Green Cuts This to 2 Days</h2>
-          <p>Our automation handles the most time-consuming steps:</p>
+          <h2 className="text-2xl font-bold text-white mt-12 mb-4">What Tranquillo Green includes in a close</h2>
+          <p>The close workflow covers:</p>
           <ul className="list-disc pl-6 space-y-2">
             <li><strong className="text-white">Bank feeds</strong> — Transactions import automatically daily</li>
             <li><strong className="text-white">Metrc sync</strong> — Inventory reconciliation runs automatically</li>
@@ -65,8 +65,8 @@ export default function Page() {
           </ul>
         </div>
         <div className="mt-12 bg-gradient-to-br from-emerald-500/10 to-emerald-500/5 rounded-2xl border border-emerald-500/20 p-8 text-center">
-          <h2 className="text-2xl font-bold text-white mb-4">Close Faster</h2>
-          <p className="text-text-muted mb-6">Automate your month-end close with Tranquillo Green. Most operators cut close time by 60%.</p>
+          <h2 className="text-2xl font-bold text-white mb-4">Cost allocation and CPA-ready workpapers</h2>
+          <p className="text-text-muted mb-6">Tranquillo Green is self-serve 280E and 471(c) cost allocation and CPA-ready workpapers for Colorado operators.</p>
           <Link href="/sign-up" className="inline-flex items-center gap-2 bg-emerald-500 hover:bg-emerald-600 text-white font-semibold px-8 py-4 rounded-lg transition-colors">
             Start Free Trial <ArrowRight className="w-5 h-5" />
           </Link>

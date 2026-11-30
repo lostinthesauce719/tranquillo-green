@@ -1,10 +1,8 @@
 /**
  * Clerk JWT provider configuration for Convex.
  *
- * This previously fell back to a hardcoded development issuer:
- *
- *   process.env.CLERK_JWT_ISSUER_DOMAIN?.trim() ||
- *     "https://grand-wallaby-27.clerk.accounts.dev";
+ * This previously fell back to a hardcoded development issuer. That value
+ * has been removed from the repo. Set the issuer from the environment only.
  *
  * That fallback made a missing environment variable invisible. A production
  * deployment without CLERK_JWT_ISSUER_DOMAIN would not error — it would

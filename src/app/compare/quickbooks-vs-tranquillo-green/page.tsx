@@ -29,7 +29,7 @@ const jsonLd = {
       name: "Why do cannabis operators switch from QuickBooks?",
       acceptedAnswer: {
         "@type": "Answer",
-        text: "Cannabis operators switch because QuickBooks doesn't understand IRC 280E, can't reconcile Metrc inventory to the general ledger, doesn't support multi-entity cannabis structures, and doesn't generate CPA-ready 280E workpapers.",
+        text: "QuickBooks does not allocate cannabis COGS under IRC 280E, reconcile Metrc inventory to the general ledger, or produce 280E workpapers.",
       },
     },
   ],
@@ -43,7 +43,7 @@ export default function VsQuickBooksPage() {
         <section className="max-w-4xl mx-auto px-6 pt-20 pb-16 text-center">
           <h1 className="text-4xl md:text-5xl font-bold text-white mb-6">QuickBooks vs Tranquillo Green</h1>
           <p className="text-xl text-text-muted max-w-2xl mx-auto">
-            QuickBooks is great for most businesses. Cannabis isn't most businesses. Here's why 200+ operators made the switch.
+            QuickBooks is general accounting software. Tranquillo Green adds 280E and 471(c) cost allocation and CPA-ready workpapers for Colorado operators.
           </p>
         </section>
 
@@ -91,13 +91,13 @@ export default function VsQuickBooksPage() {
 
         {/* Why Switch */}
         <section className="max-w-4xl mx-auto px-6 pb-20">
-          <h2 className="text-2xl font-bold text-white mb-8">Why Operators Switch from QuickBooks</h2>
+          <h2 className="text-2xl font-bold text-white mb-8">Where the products differ</h2>
           <div className="grid md:grid-cols-2 gap-6">
             {[
               { title: "280E Compliance Risk", desc: "QuickBooks lets you deduct rent, marketing, and payroll. Under 280E, most of those deductions are illegal. This creates massive IRS exposure." },
-              { title: "Manual COGS Allocation", desc: "Without automated allocation, your team spends 16+ hours/month on spreadsheets. One formula error = $25K+ IRS penalty." },
+              { title: "Manual COGS Allocation", desc: "QuickBooks does not allocate cannabis COGS under 280E. That work is usually rebuilt outside the ledger." },
               { title: "Metrc Blind Spot", desc: "QuickBooks can't see your Metrc data. Inventory variances go undetected until an auditor finds them." },
-              { title: "CPA Workpaper Hell", desc: "Your CPA spends half a day rebuilding your 280E workpapers. With Tranquillo, it's one click." },
+              { title: "CPA workpapers", desc: "Tranquillo Green exports 280E allocation support a CPA can review." },
             ].map((item, i) => (
               <div key={i} className="bg-surface-light rounded-xl border border-border p-6">
                 <h3 className="text-white font-semibold mb-2">{item.title}</h3>
@@ -110,8 +110,8 @@ export default function VsQuickBooksPage() {
         {/* Migration */}
         <section className="max-w-4xl mx-auto px-6 pb-20">
           <div className="bg-gradient-to-br from-emerald-500/10 to-emerald-500/5 rounded-2xl border border-emerald-500/20 p-8">
-            <h2 className="text-2xl font-bold text-white mb-4">Switching is Easy</h2>
-            <p className="text-text-muted mb-6">Import your QuickBooks data in 3 steps. Most operators are fully migrated within 24 hours.</p>
+            <h2 className="text-2xl font-bold text-white mb-4">Bringing books over</h2>
+            <p className="text-text-muted mb-6">QuickBooks data can be exported as CSV or connected directly, then mapped into the cannabis chart of accounts.</p>
             <div className="grid md:grid-cols-3 gap-6 mb-8">
               <div className="text-center">
                 <div className="text-emerald-400 font-bold text-lg mb-1">1. Export</div>

@@ -53,7 +53,7 @@ export default function RootLayout({ children }: { children: React.ReactNode }) 
               "@context": "https://schema.org",
               "@type": "Organization",
               name: "Tranquillo Green",
-              url: "https://tranquillo.green",
+              url: "https://www.tranquillogreen.com",
               description: "Cannabis financial operations platform with automated 280E + 471(c) allocations, Metrc-integrated inventory, and multi-entity accounting.",
               sameAs: [
                 "https://twitter.com/tranquillogreen",

@@ -1,6 +1,6 @@
 import { Metadata } from "next";
 import Link from "next/link";
-import { ArrowRight, Play, Check, Clock, Shield, Zap, BarChart3, FileCheck, Calculator, Users } from "lucide-react";
+import { ArrowRight, Play, Check, Clock, Shield, Zap, BarChart3, FileCheck, Scale, Users } from "lucide-react";
 
 export const metadata: Metadata = {
   title: "Try Tranquillo Green Free | 14-Day Demo Sandbox",
@@ -15,10 +15,10 @@ export const metadata: Metadata = {
 const features = [
   { icon: <BarChart3 className="w-5 h-5" />, title: "280E COGS Allocation", desc: "See automated allocation across facility rent, labor, shipping, and more" },
   { icon: <FileCheck className="w-5 h-5" />, title: "Metrc Reconciliation", desc: "Pre-loaded with sample Metrc data — watch variance detection in action" },
-  { icon: <Calculator className="w-5 h-5" />, title: "471(c) Election", desc: "Explore the inventory capitalization impact on your tax bill" },
+  { icon: <Scale className="w-5 h-5" />, title: "471(c) Election", desc: "See how an inventory method election is recorded in the books" },
   { icon: <Zap className="w-5 h-5" />, title: "Month-End Close", desc: "Walk through a full close workflow from bank rec to financial statements" },
   { icon: <Users className="w-5 h-5" />, title: "Multi-Entity", desc: "Switch between cultivation, manufacturing, and retail entities" },
-  { icon: <Shield className="w-5 h-5" />, title: "Audit Trail", desc: "Every action documented for IRS defense — see the full paper trail" },
+  { icon: <Shield className="w-5 h-5" />, title: "Audit Trail", desc: "Every recorded action keeps a timestamp and a user" },
 ];
 
 const steps = [
